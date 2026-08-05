@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title></title>
+<link rel="stylesheet" href="styles.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<div class="web-bg">
+  <svg class="tl" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+    <g>
+      <line class="line" x1="0" y1="0" x2="400" y2="120"/>
+      <line class="line" x1="0" y1="0" x2="400" y2="260"/>
+      <line class="line" x1="0" y1="0" x2="400" y2="400"/>
+      <line class="line" x1="0" y1="0" x2="260" y2="400"/>
+      <line class="line" x1="0" y1="0" x2="120" y2="400"/>
+      <line class="line" x1="0" y1="0" x2="0" y2="400"/>
+      <path class="arc" d="M 40 0 Q 70 70 0 100"/>
+      <path class="arc" d="M 90 0 Q 150 150 0 210"/>
+      <path class="arc" d="M 150 0 Q 240 240 0 320"/>
+      <path class="arc" d="M 220 0 Q 340 340 0 400"/>
+    </g>
+  </svg>
+  <svg class="br" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+    <g>
+      <line class="line" x1="400" y1="400" x2="0" y2="280"/>
+      <line class="line" x1="400" y1="400" x2="0" y2="140"/>
+      <line class="line" x1="400" y1="400" x2="140" y2="0"/>
+      <line class="line" x1="400" y1="400" x2="280" y2="0"/>
+      <path class="arc" d="M 360 400 Q 330 330 400 300"/>
+      <path class="arc" d="M 310 400 Q 250 250 400 190"/>
+      <path class="arc" d="M 250 400 Q 160 160 400 80"/>
+    </g>
+  </svg>
+</div>
+<div class="halftone a"></div>
+<div class="halftone b"></div>
+
+<div class="wrap">
+  <div class="ticket">
+    <svg class="burst" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+      <polygon points="32,2 39,22 60,16 44,32 60,48 39,42 32,62 25,42 4,48 20,32 4,16 25,22"
+        fill="#F2A93B" stroke="#14213D" stroke-width="2" stroke-linejoin="round"/>
+    </svg>
+
+    <span class="eyebrow">· Convite ·</span>
+    <h1>partiu, maratonar<br>os filmes do Homem-Aranha?</h1>
+    <p class="sub">fiquei muito feliz de compartilhar esse momento com você. <br> sempre fui fascinado pelo Spider, desde qd lia os quadrinhos no Objetivo,
+      com aquela marra da foto hehe. 
+    </p>
+
+    <div class="perf"></div>
+
+    <div id="body-content">
+      <div class="reel"><span></span><span></span></div>
+
+      <div class="films">
+        <div class="film"><span class="n">I.</span><span class="t">De Volta ao Lar</span><span class="y"><img class="spider-icon" src="icon.svg" alt=""></span></div>
+        <div class="film"><span class="n">II.</span><span class="t">Longe de Casa</span><span class="y"><img class="spider-icon" src="icon.svg" alt=""></span></div>
+        <div class="film"><span class="n">III.</span><span class="t">Sem Volta Para Casa</span><span class="y"><img class="spider-icon" src="icon.svg" alt=""></span></div>
+      </div>
+
+      <p class="note">tá afim de assistir comigo, senhorita MJ?</p>
+
+      <div class="actions">
+        <button id="yes">Sim!</button>
+        <button id="no">Não</button>
+      </div>
+      <div class="hint"><!--obs: o botão "não" também é meio que sim, quer ousar recusar?<--></div>
+    </div>
+
+    <div class="celebrate" id="celebrate">
+      <div class="big">Combinados! 🍿</div>
+        <p>vou deixar vc escolher o dia =p</p>
+       <div class="date-options">
+          <button class="date-choice" data-date="05/08/2026">05/08/2026</button>
+          <button class="date-choice" data-date="06/08/2026">06/08/2026</button>
+          <button class="date-choice" data-date="07/08/2026">07/08/2026</button>
+          <button class="date-choice" data-date="08/08/2026">08/08/2026</button>
+        </div>
+    </div>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
